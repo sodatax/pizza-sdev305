@@ -9,7 +9,7 @@
     <link rel="icon" href="images/pizza.png">
 
     <!-- stylesheet -->
-    <link rel="stylesheet" href="styles/pizza-styles.css";>
+    <link rel="stylesheet" href="styles/pizza-styles.css">
 </head>
 <body>
     <main>
@@ -49,15 +49,47 @@
             <!-- Select Toppings -->
             <fieldset>
                 <legend>Select Toppings</legend>
+                <label for="cheese">
+                    <input type="checkbox" id="cheese" name="toppings[]" value="cheese">Cheese</input>
+                </label>
+                <label for="pepperoni">
+                    <input type="checkbox" id="pepperoni" name="toppings[]" value="pepperoni">Pepperoni</input>
+                </label>
+                <label for="sausage">
+                    <input type="checkbox" id="sausage" name="toppings[]" value="sausage">Sausage</input>
+                </label>
+                <label for="mushrooms">
+                    <input type="checkbox" id="mushrooms" name="toppings[]" value="mushrooms">Mushrooms</input>
+                </label>
+                <label for="olives">
+                    <input type="checkbox" id="olives" name="toppings[]" value="olives">Olives</input>
+                </label>
 
             </fieldset>
 
             <!-- Pizza Size -->
             <fieldset>
                 <legend>Pizza Size</legend>
+                <select id="size" name="size">
+                    <option value="none">-- Select a size --</option>
+                    <option value="small">small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="x-large">X-Large</option>
+                </select>
             </fieldset>
             
+            <!-- Comments -->
+            <label for="comments">Additional Comments:</label>
+            <textarea rows="5" id="comments" name="comments"></textarea>
+
+            <!-- Discounts -->
+             <label for="discounts">
+                <input type="checkbox" id="discounts" name="discounts" checked>Sign me up for discounts!</input>
+             </label>
+
             <!-- Submit Button -->
+             <br>
             <button type="submit" id="order-button">Place Order</button>
         </form>
     </main>

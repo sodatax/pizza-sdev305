@@ -27,7 +27,7 @@ header img{
     max-width: 200px;
 }
 
-#contact-button{
+#contact-button, #order-button{
     border:none;
     background-color: darkgreen;
     border-color: darkgreen;
@@ -54,4 +54,12 @@ fieldset{
 label{
     display: block;
     padding-bottom: .1rem;
+}
+
+input[type="text"], textarea, select{
+    width: 100%;
+    border: 1px solid rgb(61, 61, 61);
+    border-radius: .25rem;
+    margin-bottom: 1rem;
+    padding: .75rem;
 }
