@@ -22,9 +22,10 @@
             <h2>Serving GRC Students for 50 years</h2>
             <hr>
             <p>Pizza Pizza Pizza - BC</p>
-            <a id="contact-button" href="#" role="button">Contact Us</a>
+            <a id="contact-button" href="/contact-us" role="button">Contact Us</a>
         </header>
-        <form id="pizza-form" action="#" method="get">
+        <!-- post method is more secure than get method -->
+        <form id="pizza-form" action="/submit-order" method="post">
             <!-- Contact Info -->
             <fieldset>
                 <legend>Contact Info</legend>
@@ -95,12 +96,12 @@
             <textarea rows="5" id="comments" name="comments"></textarea>
 
             <!-- Discounts -->
-             <label for="discounts">
-                <input type="checkbox" id="discounts" name="discounts" checked>Sign me up for discounts!</input>
-             </label>
+            <label for="discounts">
+               <input type="checkbox" id="discounts" name="discounts" checked>Sign me up for discounts!</input>
+            </label>
 
             <!-- Submit Button -->
-             <br>
+            <br>
             <button type="submit" id="order-button">Place Order</button>
         </form>
     </main>
